@@ -1,10 +1,10 @@
-export const dados = {
+﻿export const dados = {
   nome: "HENRIQUE FREITAS",
   subtitulo: "Desenvolvedor Java Júnior (Backend / Full Stack)",
   contatos: [
-    { label: "📍 Iguatu, CE", url: null },
-    { label: "📞 (88) 99966-1633", url: "tel:88999661633" },
-    { label: "✉️ henriquefreitas967@gmail.com", url: "mailto:henriquefreitas967@gmail.com" }
+    { label: "Iguatu, CE", url: null },
+    { label: "(88) 99966-1633", url: "tel:88999661633" },
+    { label: "henriquefreitas967@gmail.com", url: "mailto:henriquefreitas967@gmail.com" }
   ],
   redes: [
     { nome: "GitHub", url: "https://github.com/HenriqueFreitas03" },
@@ -13,15 +13,21 @@ export const dados = {
   resumo: "Recém-formado em Análise e Desenvolvimento de Sistemas na FIAP, focado no desenvolvimento Backend com Java e ecossistema Spring Boot, aplicando boas práticas de engenharia como Design Patterns. Possuo conhecimentos em Kotlin e noções de desenvolvimento frontend com React, o que me permite atuar com flexibilidade em times Full Stack. Experiência prática na orquestração de containers com Docker e fundamentos de computação em nuvem (AWS).",
   formacao: "Superior de Tecnologia em Análise e Desenvolvimento de Sistemas — FIAP (Conclusão: 2026)",
   skills: [
-    "Java & Spring Boot", "Spring Data JPA & Security", "Kotlin & Python", 
-    "Arquitetura RESTful", "React, TypeScript & CSS3", "Design Patterns & SOLID", 
-    "Docker & Docker Compose", "AWS (EC2, S3, RDS)", "MySQL, Oracle & MongoDB"
+    "Java & Spring Boot",
+    "Spring Data JPA & Security",
+    "Kotlin & Python",
+    "Arquitetura RESTful",
+    "React, TypeScript & CSS3",
+    "Design Patterns & SOLID",
+    "Docker & Docker Compose",
+    "AWS (EC2, S3, RDS)",
+    "MySQL, Oracle & MongoDB"
   ],
   projetos: [
     {
       titulo: "MÁQUINA VIRTUAL & INTERPRETADOR BINÁRIO",
       tags: "Java / Hardware Virtual",
-      desc: "Desenvolvimento de um emulador de hardware completo do zero: Memória RAM isolada gerenciando ponteiros, Processador decodificando Opcodes nativos em tempo real (Método B) com IO de caracteres, e Interpretador de arquivos capaz de gerenciar desvios de fluxo e loops complexos de leitura para frente e para trás em arquivos binários (.bin).",
+      desc: "Desenvolvimento de um emulador de hardware completo do zero: Memória RAM isolada gerenciando ponteiros, Processador decodificando Opcodes nativos em tempo real (Método B) com I/O de caracteres, e Interpretador de arquivos capaz de gerenciar desvios de fluxo e loops complexos de leitura para frente e para trás em arquivos binários (.bin).",
       imagem: null,
       detalhes: "Emulador de hardware construído do zero: memória RAM isolada com gerenciamento de ponteiros, processador decodificando Opcodes nativos em tempo real (Método B) com I/O de caracteres e interpretador de arquivos binários (.bin) com suporte a desvios de fluxo e loops complexos de leitura para frente e para trás.",
       link: null
@@ -37,7 +43,7 @@ export const dados = {
     {
       titulo: "PADRONIZAÇÃO E CONTEINERIZAÇÃO COM DOCKER",
       tags: "DevOps / Full Stack",
-      desc: "Implementação e configuração de ambientes isolados usando Docker e Docker Compose para aplicações Full Stack (Unindo API Java, Front End e Bancos de Dados), garantindo paridade total entre desenvolvimento e produção.",
+      desc: "Implementação e configuração de ambientes isolados usando Docker e Docker Compose para aplicações Full Stack (unindo API Java, Front End e Bancos de Dados), garantindo paridade total entre desenvolvimento e produção.",
       imagem: null,
       detalhes: "Ambientes isolados com Docker e Docker Compose unindo API Java, Front End e bancos de dados, garantindo paridade total entre desenvolvimento e produção.",
       link: null
